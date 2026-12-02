@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# WhatsApp sessions
+sessions/
+auth_info/
+*.session
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Build files
+dist/
+coverage/
